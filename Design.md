@@ -59,3 +59,22 @@ After the player wins the game, they have the option to play in hard mode.
 ***
 
 ## Gameplay
+
+***
+
+## Controls
+
+KEYBOARD:
+With WASD the character moves in all directions (if two keys are pressed the character can move diagonally)
+With ↑←↓→ the character shoots in the selected direction (if two keys are pressed, the character can shoot diagonally)
+Power-ups are activated by pressing SPACE
+
+GAMEPAD:
+With the left joystick, the character moves in all directions
+With the right joystick, the character shoots in the selected direction
+The D-pad can also be used to move
+The ABXY buttons can also be used to shoot
+
+MOBILE:
+The left transparent button is for moving the character in all directions
+The right transparent button is for shooting in all directions
