@@ -1,0 +1,61 @@
+# Narrative structure
+Since this is a minigame, it doesn’t have a background at all, unlike the original game.
+Stardew Valley is an open-ended country-life RPG where you inherit your grandfather’s farm and start a new life with almost no recourses at all. In the journey of the prairie king, it can be assumed that the player has to beat the enemies to reunite with his lover.
+
+
+***
+
+Analysis of each level
+There are 3 stages in game: prairie, which has 4 areas and a Boss fight and forest and Graveyard which both have 3 areas and a boss fight.
+
+In game there are power ups dropped by enemies, those are:
+The 1 coin, that adds one coin to the player’s in game in game money.
+The 5 coin, adds 5 coins to the player’s in game in game money. Appears less often.
+The 1-Up, which increases life by one.
+Coffee, which increases movement speed for approximately 16 seconds.
+The heavy machine gun, which significantly increases fire rate and lasts about 12 seconds.
+The screen nuke, which instantly destroys all enemies on-screen, but they do not drop any items.
+The shotgun, which causes three bullets to be fired at once in a cone at a slower rate for about 12 seconds.
+The smoke bomb, which teleports the player to a random spot on-screen, causing the enemies to stand still confused with question marks in their head.  Enemies will continue to spawn, building up inside the spawn zones. Lasts about 4 seconds.
+The sheriff badge, which increases fire rate and movement speed, and causes three bullets to be fired at once in a cone. With max boots/gun upgrades, this item is only a minor buff. Lasts about 24 seconds.
+The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
+The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
+
+There are also updates. These can be purchased at the vendor, who appears at end of every second level (1-2,1-4,2-1,2-3,3-1 and 3-3). They present the player with three upgrades that can be purchased with the coins mentioned above. The player can only purchase one item per visit, and they are always presented in the same order. The player has to have bought the item in that slot in order to get a better one in the next vendor visit. The upgrades are the following:
+
+Vendor Slot 1:
+Boots that upgrade movement speed. The first two visits will grant these, the first one costing 8 coins and the second 20.
+1-Up that grant one more life to the player. It costs 10 coins
+Vendor slot 2:
+The first three visits will give the player guns that increase shooting speed.In order, they cost 10,20 and 30 coins respectively.
+The super-gun, that applies the effect of the shotgun powerup permanently without the fire-rate debuff. Will also be shown as a 4th icon on the left, on top of the other 3. Picking up the shotgun power-up will not increase the bullet spread, but will still decrease fire-rate. This upgrade is only available in hard mode. It costs 99 coins.
+The sheriff badge, does the same as the power up one. Costs 10 coins
+
+Vendor slot 3:
+First three visits grant ammo, which increases bullet damage to 2 / 3 / 4. Bullets gain penetration, such that if a bullet destroys an enemy with damage left over, it will keep going until its damage is depleted, allowing at least two weak enemies to be killed with one bullet. They cost 15, 30 and 45 respectively.
+A sheriff badge, that does the same as the power up one. Costs 10 coins.
+
+
+In the game, there are enemies that the player fights during the different areas. These are:
+The Orc, with 1HP. Walks slowly towards the player, often spawning in large numbers. First appears in stage 1.
+The spike ball, with 2 HP while moving and 7HP when deployed. Inters the area, walks to a random location, and deploys into an armored spike ball. Kills the player on contact, whether deployed or undeployed. If time has run out and the only remaining enemies are spike balls, their HP is reduced to 1. Damage done to the spike ball while it is moving is still effective after it deploys. First appears in stage one.
+The ogre, with 3HP. It moves slowly and destroys spike balls on contact. First appears in stage 1 and stage 2.
+The mushroom, with 2 HP. It moves quickly, running as fast as a player without speed upgrades. First appears in stage 2.
+Evil butterfly, with 1 HP. This is the first flying enemy. It can spawn anywhere on the perimeter and fly towards the player, and can also fly over obstacles. First appears in stage 2.
+The mummy, with 6 HP. It moves slowly, but spawns in large hordes. First appears in stage 3.
+The Imp, with 3HP. It’s a flying enemy that can spawn anywhere on the perimeter, seeking the player. Can fly over obstacles and is not distracted by the Gopher or deterred by the Tombstone power-up. First appears in stage 3.
+
+In the game there is also a friendly, Gopher, with infinite HP. It distracts enemies and draws them towards itself, killing them on impact. Does not harm the player and cannot be killed by them either. It disappears after fully crossing the screen. It may carry the player on a parade float after defeating a boss. It appears at random.
+
+There are also two bosses the player will encounter:
+The cowboy. It appears in the first two fights, having 50 HP in the first and 100 HP in the second. Both fights with the cowboy take place in open fields with little cover. The player and cowboy are separated by a ravine/river, which can only be crossed with a lucky smoke bomb. The cowboy will run out of cover and shoot a volley of bullets upwards, sometimes matching the player's movements, before retreating back to cover. He often pauses behind cover, and sometimes outside of cover. Upon dying, the boss drops an extra life, a bridge appears crossing the river, and a raft pickup appears which sends the player to the next stage.
+Fector. It’s the final boss and has 350 HP. It is significantly more difficult than the Cowboy. Movement is not restricted on this stage, for the player or for Fector. Fector can fire directly at the player, or in eight directions, as with the Wheel power-up. As his health decreases, he starts summoning enemies. The player is victorious after defeating Fector.
+
+The game has collision in all sides of the screen, and in some levels there are collisions distributed throughout the screen. In stage two, for example, that is seen with a cut trunk and some bushes. 
+
+After the player wins the game, they have the option to play in hard mode.
+
+
+***
+
+## Gameplay
