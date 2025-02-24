@@ -20,3 +20,9 @@ Journey of the prairie king is a shooter minigame that can be found inside the b
 
 ***
 ## Index
+
+[General Analisys](https://github.com/Keral06/a/wiki/General-Analisys)
+[Design](https://github.com/lFreecss/Gunbird/wiki/Design)
+[UI](https://github.com/lFreecss/Gunbird/wiki/UI)
+[Audio](https://github.com/Keral06/a/wiki/Audio)
+[Art](https://github.com/Keral06/a/wiki/Audio)
