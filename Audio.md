@@ -19,7 +19,8 @@ The friendly can appear randomly. The store pops up every second level.
 ***
 
 ## Individual links to all the files
-OGG:
+### OGG:
+
 [Journey of the prairie king final boss](https://github.com/Keral06/a/blob/d40e22cf6350abd1a263d94afca48e82deca3822/audio/76.-Journey-Of-The-Prairie-King-_Final-Boss-_-Ending_.ogg)
 
 [Journey of the prairie king overworld](https://github.com/Keral06/a/blob/d40e22cf6350abd1a263d94afca48e82deca3822/audio/74.-Journey-Of-The-Prairie-King-_Overworld__1.ogg)
@@ -30,7 +31,7 @@ OGG:
 
 ***
 
-# WAV:
+###  WAV:
 
 [Journey of the prairie king final boss ending](https://github.com/Keral06/a/blob/d40e22cf6350abd1a263d94afca48e82deca3822/audio/76.-Journey-Of-The-Prairie-King-_Final-Boss-_-Ending_.wav)
 
