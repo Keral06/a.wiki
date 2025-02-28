@@ -1,5 +1,5 @@
 # Las Chachi Pistachi
-![](https://github.com/Keral06/a/blob/f6a7af6bd8daed99043bd82e8ad991a86593435f/images/IMG_0971.PNG)
+![](https://github.com/Keral06/a/blob/000fb51a3dc5d818259f6ec653bf9a0d4cce9865/images/pene.png)
 ***
 ## Game title
 ![](https://github.com/Keral06/a/blob/f6a7af6bd8daed99043bd82e8ad991a86593435f/images/DTaOgz.png)
