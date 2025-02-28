@@ -66,7 +66,9 @@ RULES:
 * Random power-ups not affected by ingame “Luck”
 * The character cannot get to the next screen till all the enemies are dead
 * The character cannot trespass the “walls” of the game
+
 OBJECTS:
+
 Enemies:
 
 * Orc
