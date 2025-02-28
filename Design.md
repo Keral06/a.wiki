@@ -60,7 +60,55 @@ After the player wins the game, they have the option to play in hard mode.
 
 ## Gameplay
 
-***
+RULES:
+If the enemies touch the player, he loses one life
+One upgrade per level in the shop (if you have the required coins)
+Random power-ups not affected by ingame “Luck”
+The character cannot get to the next screen till all the enemies are dead
+The character cannot trespass the “walls” of the game
+OBJECTS:
+Enemies
+Orc
+Spikeball
+Ogre
+Mushroom
+Evil butterfly
+Mummy
+Imp
+Cowboy
+Fector
+Room objects	
+Walls
+Trees
+Collectables
+1 coin
+5 coin
+Coffe
+Heavy Machine Gun
+Screen Nuke
+Shotgun
+Smoke bomb
+Sheriff badge
+Tombstone
+Wagon Wheel
+Scoring/Health objects
+1-UP
+
+Upgrades
+Boots
+Gun
+Supergun
+Ammo
+Player character
+Sheriff
+Non-player characters
+Gopher
+Wife
+ 
+EVENTS:
+Shop
+Upgrade of a stat
+Power-ups animations
 
 ## Controls
 
