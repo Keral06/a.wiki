@@ -2,7 +2,7 @@
 
 ***
 ## Game title
-
+![](images/DTaOgz.png)
 
 ***
 ## Game description
