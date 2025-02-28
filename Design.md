@@ -67,8 +67,8 @@ RULES:
 * The character cannot get to the next screen till all the enemies are dead
 * The character cannot trespass the “walls” of the game
 OBJECTS:
-* Enemies
-** Orc
+Enemies:
+* Orc
 * Spikeball
 * Ogre
 * Mushroom
@@ -77,10 +77,10 @@ OBJECTS:
 * Imp
 * Cowboy
 * Fector
-* Room objects	
+Room objects:	
 * Walls
 * Trees
-* Collectables
+Collectables:
 * 1 coin
 * 5 coin
 * Coffe
@@ -91,24 +91,22 @@ OBJECTS:
 * Sheriff badge
 * Tombstone
 * Wagon Wheel
-* Scoring/Health objects
+Scoring/Health objects:
 * 1-UP
-
-Upgrades
-Boots
-Gun
-Supergun
-Ammo
-Player character
-Sheriff
-Non-player characters
-Gopher
-Wife
- 
+Upgrades:
+* Boots
+* Gun
+* Supergun
+* Ammo
+Player character:
+* Sheriff
+Non-player characters:
+* Gopher
+* Wife 
 EVENTS:
-Shop
-Upgrade of a stat
-Power-ups animations
+* Shop
+* Upgrade of a stat
+* Power-ups animations
 
 ## Controls
 
