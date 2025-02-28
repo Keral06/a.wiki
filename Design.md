@@ -68,6 +68,7 @@ RULES:
 * The character cannot trespass the “walls” of the game
 OBJECTS:
 Enemies:
+
 * Orc
 * Spikeball
 * Ogre
@@ -77,10 +78,14 @@ Enemies:
 * Imp
 * Cowboy
 * Fector
+
 Room objects:	
+
 * Walls
 * Trees
+
 Collectables:
+
 * 1 coin
 * 5 coin
 * Coffe
@@ -91,19 +96,29 @@ Collectables:
 * Sheriff badge
 * Tombstone
 * Wagon Wheel
+
 Scoring/Health objects:
+
 * 1-UP
+
 Upgrades:
+
 * Boots
 * Gun
 * Supergun
 * Ammo
+
 Player character:
+
 * Sheriff
+
 Non-player characters:
+
 * Gopher
 * Wife 
+
 EVENTS:
+
 * Shop
 * Upgrade of a stat
 * Power-ups animations
