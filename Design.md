@@ -25,6 +25,7 @@ There are also updates. These can be purchased at the vendor, who appears at end
 Vendor Slot 1:
 Boots that upgrade movement speed. The first two visits will grant these, the first one costing 8 coins and the second 20.
 1-Up that grant one more life to the player. It costs 10 coins
+
 Vendor slot 2:
 The first three visits will give the player guns that increase shooting speed.In order, they cost 10,20 and 30 coins respectively.
 The super-gun, that applies the effect of the shotgun powerup permanently without the fire-rate debuff. Will also be shown as a 4th icon on the left, on top of the other 3. Picking up the shotgun power-up will not increase the bullet spread, but will still decrease fire-rate. This upgrade is only available in hard mode. It costs 99 coins.
@@ -33,7 +34,7 @@ The sheriff badge, does the same as the power up one. Costs 10 coins
 Vendor slot 3:
 First three visits grant ammo, which increases bullet damage to 2 / 3 / 4. Bullets gain penetration, such that if a bullet destroys an enemy with damage left over, it will keep going until its damage is depleted, allowing at least two weak enemies to be killed with one bullet. They cost 15, 30 and 45 respectively.
 A sheriff badge, that does the same as the power up one. Costs 10 coins.
-
+![](https://github.com/Keral06/a/blob/92df5f489b9abcf626664cb22eb329363c21f6cc/images/Journey-Of-The-Prairie-King-gameplay.png)
 
 In the game, there are enemies that the player fights during the different areas. These are:
 The Orc, with 1HP. Walks slowly towards the player, often spawning in large numbers. First appears in stage 1.
