@@ -14,7 +14,7 @@ Track that sounds when you fight the final boss and when you end the game
 
 ##  FX
 
-The friendly can appear randomly. The store pops up every second level. 
+[https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/coin-recieved-230517.ogg](Coin Sound)
 
 ***
 
