@@ -1,7 +1,7 @@
 # Narrative structure
 Since this is a minigame, it doesn’t have a background at all, unlike the original game.
 Stardew Valley is an open-ended country-life RPG where you inherit your grandfather’s farm and start a new life with almost no recourses at all. In the journey of the prairie king, it can be assumed that the player has to beat the enemies to reunite with his lover!
-[](https://github.com/Keral06/a/blob/aa25d7f9bba29ffed831d37633bfdd3943f12009/images/unnamed.png)
+(https://github.com/Keral06/a/blob/aa25d7f9bba29ffed831d37633bfdd3943f12009/images/unnamed.png)
 
 
 ***
