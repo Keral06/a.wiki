@@ -15,14 +15,23 @@ Track that sounds when you fight the final boss and when you end the game
 ##  FX
 
 [Coin Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/coin-recieved-230517.ogg)
+This is the sound that plays as the player collides against a coin.
 
 [Enemy Death](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/enemy%20death.ogg)
 
+This is the sound that plays when an enemy dies as a bullet impacts against it.
+
 [Power Up](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/power-up-type-1-230548.ogg)
+
+This is the sound that plays when the player collides against a power up.
 
 [Bullet Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/prairie%20king%20bullet.ogg)
 
+This is what sounds when the player character fires a bullet.
+
 [Walk Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/prairie%20king%20walk.ogg)
+
+This is what plays as any character (human) walks.
 
 ***
 
