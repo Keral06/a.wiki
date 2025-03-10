@@ -106,7 +106,7 @@ After the player wins the game, they have the option to play in hard mode.
 
 ***
 
-#Gameplay
+# Gameplay
 
 RULES:
 * If the enemies touch the player, he loses one life
