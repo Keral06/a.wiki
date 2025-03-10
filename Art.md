@@ -69,3 +69,48 @@ Lastly, we have these. The house only shows up at the end alongside the image of
 In this game, there are three distinctive levels. Those levels have sublevels in them, but they all use the same art. These are the tile sets used throughout the whole game.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/1%20(1).png)
+
+## Stage 1
+
+### Area 1
+### Area 2
+### Area 3
+### Area 4
+### Boss
+
+## Stage 2
+### Area 1
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%202%20IRENE.gif)
+
+### Area 2
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%202_2%20IRENE.gif)
+
+### Area 3
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%202_3%20IRENE.gif)
+
+### Boss
+
+## Stage 3
+
+### Area 1
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%203%20IRENE.gif)
+
+### Area 2
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%203_2%20IRENE.gif)
+
+### Area 3
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%203_3%20IRENE.gif)
+
+### Boss
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/separadores/level%20art/Area%203_Boss%20IRENE.gif)
+
+
+![](https://github.com/Keral06/a/blob/d25cdf7e9ae09de0cab49acbb26417a72d1a4ab2/images/dfgh/dfgh_page-0001.jpg)
+
