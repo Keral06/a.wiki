@@ -5,7 +5,7 @@ Stardew Valley is an open-ended country-life RPG where you inherit your grandfat
 ![](https://github.com/Keral06/a/blob/aa25d7f9bba29ffed831d37633bfdd3943f12009/images/unnamed.png)
 ***
 
-Analysis of each level
+# Analysis of each level
 There are 3 stages in game: prairie, which has 4 areas and a Boss fight and forest and Graveyard which both have 3 areas and a boss fight.
 
 In game there are power ups dropped by enemies, those are:
@@ -21,7 +21,7 @@ The sheriff badge, which increases fire rate and movement speed, and causes thre
 The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
 The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
 
-![](https://github.com/Keral06/a/wiki/UI)
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
 There are also updates. These can be purchased at the vendor, who appears at end of every second level (1-2,1-4,2-1,2-3,3-1 and 3-3). They present the player with three upgrades that can be purchased with the coins mentioned above. The player can only purchase one item per visit, and they are always presented in the same order. The player has to have bought the item in that slot in order to get a better one in the next vendor visit. The upgrades are the following:
 
