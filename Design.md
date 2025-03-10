@@ -8,7 +8,7 @@ Stardew Valley is an open-ended country-life RPG where you inherit your grandfat
 # Analysis of each level
 There are 3 stages in game: prairie, which has 4 areas and a Boss fight and forest and Graveyard which both have 3 areas and a boss fight.
 
-### Power ups
+## Power ups
 In game there are power ups dropped by enemies, those are:
 
 The 1 coin, that adds one coin to the player’s in game in game money.
@@ -37,7 +37,7 @@ The player can keep a power up in their inventory at all times while still being
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
-### The store
+## The store
 There are also updates. These can be purchased at the vendor, who appears at the end of every second level (1-2,1-4,2-1,2-3,3-1 and 3-3). They present the player with three upgrades that can be purchased with the coins mentioned above. The player can only purchase one item per visit, and they are always presented in the same order. The player has to have bought the item in that slot in order to get a better one in the next vendor visit. The upgrades are the following:
 
 ### Vendor Slot 1:
@@ -59,7 +59,7 @@ A sheriff badge, that does the same as the power up one, will appear the fourth 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/qqq/qqq_page-0001.jpg)
 
 
-### Enemies & friendly
+## Enemies & friendly
 
 In the game, there are enemies that the player fights during the different areas. These are:
 
@@ -81,7 +81,7 @@ In the game there is also a friendly, Gopher, with infinite HP. It distracts ene
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
 
-### Bosses
+## Bosses
 
 There are also two bosses the player will encounter:
 
