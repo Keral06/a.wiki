@@ -27,9 +27,9 @@ Character wise the only ones left are the player and the store owner who is also
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/otros%20personajes%20copia.png)
 
 
-These are all the things that can be boight at the store. They turn into UI elements when bought. 
+These are all the things that can be bought at the store. They turn into UI elements when bought. 
 
-![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aAAAA.png)
+![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/separadores/eeeee.png)
 
 These are all the powerups the player can get. They could also count as UI as they are put in a box when the player puts them on hold.
 
