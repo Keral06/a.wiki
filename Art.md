@@ -56,6 +56,10 @@ These are dropped by the bosses and make the player advance to the next stage.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
 
+When the player beats a level they are guided to the next one with this arrow.
+
+![](https://github.com/Keral06/a/blob/f3c6d5a8a8d9d147c45adc63e2b31eb97e90bfc8/images/separadores/flecha.png)
+
 Lastly, we have these. The house only shows up at the end alongside the image of the player and their wife kissing. In this image, you can also see the animations for different things in the game, like the smoke bomb or the different substances the monsters leave behind when they die. The dialogues said by the bosses are also here, alongside the different bullets that can be used through the game.
 
 ![](https://github.com/Keral06/a/blob/40f607e68234a8f1c0d4bc7107d0cc19aafdb049/images/separadores/otros%20copia.png)
