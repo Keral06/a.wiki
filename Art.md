@@ -40,7 +40,7 @@ These are dropped by the bosses and make the player advance to the next stage.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
 
-Lastly, we have these. The house only shows up at the end. In this image, you can also see the animations for different things in the game, like the smoke bomb or the substance the monsters leave behind when they die.
+Lastly, we have these. The house only shows up at the end. In this image, you can also see the animations for different things in the game, like the smoke bomb or the substance the monsters leave behind when they die. The dialogues said by the bosses are also here.
 
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/separadores/otros.png)
 
