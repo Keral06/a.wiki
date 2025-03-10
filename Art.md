@@ -81,6 +81,8 @@ In this game, there are three distinctive levels. Those levels have sublevels in
 ### Area 4
 ### Boss
 
+![](https://github.com/Keral06/a/blob/f754c7f3c07bc16770e582ccd394c36357b87c55/images/separadores/level%20art/Area%201_Boss.gif)
+
 ## Stage 2
 ### Area 1
 
