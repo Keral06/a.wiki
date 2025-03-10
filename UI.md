@@ -23,6 +23,8 @@ When finished (and if the player has won), they are shown an image that says End
 
 ![](https://github.com/Keral06/a/blob/5a19e89232c88ef480ae89cdb1f8e2e51d6e36d2/images/separadores/Journey-Of-The-Prairie-King-gameplay.png)
 
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
 ***
 
 ## Sprite sheet of all the UI elements
@@ -41,5 +43,5 @@ This is what appears at the beginning of the game and at the end.
 
 ![](https://github.com/Keral06/a/blob/9a7bca75ea305377982bf029cd5133b7e9fa02f9/images/separadores/x.png)
 ***
-
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
 
