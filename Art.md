@@ -18,7 +18,7 @@ Those are not the only enemies, though, as the player must fight three boss figh
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/boss.png)
 
-Luckily, the player does not only encounter characters that want to harm him, and this one is that:  a friendly that helps the player.
+Luckily, the player does not only encounter characters that want to harm him, and this one is that:  a friendly that helps the player. It's also the one that carries the player out after winning against the bosses.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/friendly.png)
 
