@@ -9,31 +9,60 @@ Track that sounds throughtout the game.
 
 Stardew Valley OST - Journey Of The Prairie King - Final Boss & Ending
 
-Track that sounds when you fight the final boss and when you end the game
+Track that sounds when you fight the final boss.
 
 ***
 
 ##  FX
 
-[Coin Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/coin-recieved-230517.ogg)
+[Coin Sound](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Pickup_Coin15.wav)
 
 This is the sound that plays as the player collides against a coin.
 
-[Enemy Death](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/enemy%20death.ogg)
+[Enemy Death](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/dead.wav)
 
 This is the sound that plays when an enemy dies as a bullet impacts against it.
 
-[Power Up](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/power-up-type-1-230548.ogg)
-
-This is the sound that plays when the player collides against a power up.
-
-[Bullet Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/prairie%20king%20bullet.ogg)
-
-This is what sounds when the player character fires a bullet.
-
-[Walk Sound](https://github.com/Keral06/a/blob/d5424fa695c148f12a473192a1d0a1c35f0b5ec8/sound%20effects/prairie%20king%20walk.ogg)
+[Walk Sound](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_Footstep.wav)
 
 This is what plays as any character (human) walks.
+
+[Deathç](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_dead.wav)
+
+This is the sound that plays when the player dies.
+
+[Explosion](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_explosion.wav)
+
+This is the sound that plays when the player grabs the power up that destroys all enemies.
+
+[Gopher](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_gopher.wav)
+
+Sound the gopher makes.
+
+[Gunshot](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_gunshot.wav)
+[Gunload](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_gunload.wav)
+
+These are the sounds the gun makes.
+
+[Monster gets hit](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_monsterhit.wav)
+
+The sound that plays when a monster is hit, but not killed.
+
+[Powerup](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_powerup.wav)
+
+Sound that plays when the player picks up a powerup.
+
+[Store](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_Secret.wav)
+
+This plays when the player buys an object from the store.
+
+[Ending](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_singing.wav)
+
+This plays as the cowboy reunites with his wife.
+
+[Undead](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_undead.wav)
+
+This plays when the player picks up the tombstone and turns into a zombie.
 
 ***
 
