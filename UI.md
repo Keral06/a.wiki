@@ -16,6 +16,8 @@
 ## Sprite sheet of all the UI elements
 
 Here you can see the instructions the player is given when they start the game. The clock that shows next to the time/bar, and the coin and head that appear next to the money and the lives that the player has, respectively. There's also the pocket where the player keeps the power ups stored.
+
+
 ![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/ui.png)
 
 
