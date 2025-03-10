@@ -1,13 +1,14 @@
 ## Music
 Stardew Valley OST - Journey Of The Prairie King - The Outlaw
 
-Track that sounds (outlaw)
+Track that sounds while the player is fighting the cowboy boss.
 
 Stardew Valley OST - Journey Of The Prairie King - Overworld
 
-Track that sounds (overworld)
+Track that sounds throughtout the game.
 
 Stardew Valley OST - Journey Of The Prairie King - Final Boss & Ending
+
 Track that sounds when you fight the final boss and when you end the game
 
 ***
