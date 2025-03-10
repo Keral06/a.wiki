@@ -21,6 +21,8 @@ The sheriff badge, which increases fire rate and movement speed, and causes thre
 The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
 The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
 
+![](https://github.com/Keral06/a/wiki/UI)
+
 There are also updates. These can be purchased at the vendor, who appears at end of every second level (1-2,1-4,2-1,2-3,3-1 and 3-3). They present the player with three upgrades that can be purchased with the coins mentioned above. The player can only purchase one item per visit, and they are always presented in the same order. The player has to have bought the item in that slot in order to get a better one in the next vendor visit. The upgrades are the following:
 
 Vendor Slot 1:
@@ -36,7 +38,7 @@ Vendor slot 3:
 First three visits grant ammo, which increases bullet damage to 2 / 3 / 4. Bullets gain penetration, such that if a bullet destroys an enemy with damage left over, it will keep going until its damage is depleted, allowing at least two weak enemies to be killed with one bullet. They cost 15, 30 and 45 respectively.
 A sheriff badge, that does the same as the power up one. Costs 10 coins.
 
-![](https://github.com/Keral06/a/blob/f1fc81079a3a9e2f6b926f3ab6e6039aaf5a0716/images/Journey-Of-The-Prairie-King-gameplay.png)
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/qqq/qqq_page-0001.jpg)
 
 In the game, there are enemies that the player fights during the different areas. These are:
 The Orc, with 1HP. Walks slowly towards the player, often spawning in large numbers. First appears in stage 1.
@@ -48,6 +50,8 @@ The mummy, with 6 HP. It moves slowly, but spawns in large hordes. First appears
 The Imp, with 3HP. It’s a flying enemy that can spawn anywhere on the perimeter, seeking the player. Can fly over obstacles and is not distracted by the Gopher or deterred by the Tombstone power-up. First appears in stage 3.
 
 In the game there is also a friendly, Gopher, with infinite HP. It distracts enemies and draws them towards itself, killing them on impact. Does not harm the player and cannot be killed by them either. It disappears after fully crossing the screen. It may carry the player on a parade float after defeating a boss. It appears at random.
+
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
 
 There are also two bosses the player will encounter:
 The cowboy. It appears in the first two fights, having 50 HP in the first and 100 HP in the second. Both fights with the cowboy take place in open fields with little cover. The player and cowboy are separated by a ravine/river, which can only be crossed with a lucky smoke bomb. The cowboy will run out of cover and shoot a volley of bullets upwards, sometimes matching the player's movements, before retreating back to cover. He often pauses behind cover, and sometimes outside of cover. Upon dying, the boss drops an extra life, a bridge appears crossing the river, and a raft pickup appears which sends the player to the next stage.
@@ -143,3 +147,5 @@ The ABXY buttons can also be used to shoot
 MOBILE:
 The left transparent button is for moving the character in all directions
 The right transparent button is for shooting in all directions
+
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
