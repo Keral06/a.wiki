@@ -173,6 +173,9 @@ Non-player characters:
 * Gopher
 * Wife 
 
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
+
+
 ## EVENTS:
 
 * Shop
