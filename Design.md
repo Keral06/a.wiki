@@ -77,7 +77,7 @@ The mummy, with 6 HP. It moves slowly, but spawns in large hordes. Appears in st
 
 The Imp, with 3HP. It’s a flying enemy that can spawn anywhere on the perimeter, seeking the player. Can fly over obstacles and is not distracted by the Gopher or deterred by the Tombstone power-up. Appears in stage 3.
 
-In the game there is also a friendly, Gopher, with infinite HP. It distracts enemies and draws them towards itself, killing them on impact. Does not harm the player and cannot be killed by them either. It disappears after fully crossing the screen. It may carry the player on a parade float after defeating a boss. Furthermore, it appears at random.
+In the game there is also a friendly, Gopher, with infinite HP. It distracts enemies and draws them towards itself, killing them on impact. It does not harm the player and cannot be killed by them either. Likewise, it disappears after fully crossing the screen. It may carry the player on a parade float after defeating a boss. The Gopher appears at random but can also be seen dragging the player to the next stage after a boss fight.
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
 
