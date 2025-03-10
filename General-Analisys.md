@@ -6,7 +6,7 @@ It’s a twin stick shooter, a classic one being SmashTV, Robotron 2048… In th
 ***
 
 ## History of the game
-The game was created inside the game known as Stardew Valley. Stardew Valley is a farming simulator game inspired by the saga Story of Seasons. In this game, the main character builds their life in a town named Pelican Town, where they have to improve their farm and the community while finding love and friendships. In the game, there is a tavern where the player can find two arcade machines: Junimo Kart and Journey of the Prairie King. 
+The game was created inside the game known as Stardew Valley. Stardew Valley is a farming simulator game inspired by the saga Story of Seasons made by ConcernedApe, Eric Barone. In this game, the main character builds their life in a town named Pelican Town, where they have to improve their farm and the community while finding love and friendships. In the game, there is a tavern where the player can find two arcade machines: Junimo Kart and Journey of the Prairie King. 
 
 There isn’t more information on the subject online. It was introduced in the 1.0 version of the game, and after that it got continuous updates up until the 1.6 version.
 
