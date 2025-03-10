@@ -27,9 +27,18 @@ Character wise the only ones left are the player and the store owner who is also
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/otros%20personajes.png)
 
 
-These are all the things that can be boight at the store
-![](https://github.com/Keral06/a/blob/649c4b93a9da1c92190ba8615d519de24ac803d7/images/separadores/aAAAA.png)
+These are all the things that can be boight at the store. They turn into UI elements when bought. 
 
+![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aAAAA.png)
+
+These are all the powerups the player can get. They could also count as UI as they are put in a box when the player puts them on hold.
+
+![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/sdaasdasdasdasdasdadsasd.png)
+
+
+These are dropped by the bosses and make the player advance to the next stage.
+
+![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
 
 ## Level art
 
