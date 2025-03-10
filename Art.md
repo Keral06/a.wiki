@@ -12,9 +12,9 @@ This image is all the sprites used in game, not separating the characters from t
 
 During the game the player encounters various enemies. These are their sprites.
 
-![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/Enemigos.png)
+![](https://github.com/Keral06/a/blob/0f3c7c6ffb1106907a3a8e27675e7ab3ab4a41f3/images/enemigos%20(1).png)
 
-The enemies become shadowy when they die, before they turn into a green substance.
+The enemies become shadowy when they die.
 
 ![](https://github.com/Keral06/a/blob/8fd418669ea4e0e2d099ee16a38e9f6be628dca8/images/separadores/sombras.png)
 
@@ -56,9 +56,9 @@ These are dropped by the bosses and make the player advance to the next stage.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
 
-Lastly, we have these. The house only shows up at the end. In this image, you can also see the animations for different things in the game, like the smoke bomb or the substance the monsters leave behind when they die. The dialogues said by the bosses are also here.
+Lastly, we have these. The house only shows up at the end alongside the image of the player and their wife kissing. In this image, you can also see the animations for different things in the game, like the smoke bomb or the different substances the monsters leave behind when they die. The dialogues said by the bosses are also here, alongside the different bullets that can be used through the game.
 
-![](https://github.com/Keral06/a/blob/0f5362158eabbfb670c7094304fbc4f9b0098b99/images/separadores/otros.png)
+![](https://github.com/Keral06/a/blob/0f3c7c6ffb1106907a3a8e27675e7ab3ab4a41f3/images/separadores/ssss.png)
 
 ## Level art
 
