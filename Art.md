@@ -93,6 +93,8 @@ In this game, there are three distinctive levels. Those levels have sublevels in
 
 ### Boss
 
+![](https://github.com/Keral06/a/blob/0594ee97843be4448630e05cc83cedb8692d52b8/images/separadores/level%20art/Area%202_Boss%20IRENE.gif)
+
 ## Stage 3
 
 ### Area 1
