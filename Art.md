@@ -14,7 +14,7 @@ During the game the player encounters various enemies. These are their sprites.
 
 ![](https://github.com/Keral06/a/blob/0f3c7c6ffb1106907a3a8e27675e7ab3ab4a41f3/images/enemigos%20(1).png)
 
-The enemies become shadowy when they die.
+The enemies become shadowy when they die, before turning into something else.
 
 ![](https://github.com/Keral06/a/blob/8fd418669ea4e0e2d099ee16a38e9f6be628dca8/images/separadores/sombras.png)
 
@@ -30,7 +30,7 @@ This is what they use to carry the player,
 
 ![](https://github.com/Keral06/a/blob/dc8c5650e3d6896207acbfa281ca606eef99efc8/images/separadores/112.png)
 
-Character wise the only ones left are the player and the store owner who is also his wife.
+Character wise, the only ones left are the player and the store owner who is also his wife.
 
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/otros%20personajes%20copia.png)
 
@@ -39,24 +39,24 @@ These are all the things that can be bought at the store. They turn into UI elem
 
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/separadores/eeeee.png)
 
-The store looks like this.
+The store looks like this, with the sprites of the things that can be bought on it.
 
 ![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/tienda.png)
 
-These are all the powerups the player can get. They could also count as UI as they are put in a box when the player puts them on hold.
+These are all the power ups the player can get. They could also count as UI as they are put in a box when the player puts them on hold.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/sdaasdasdasdasdasdadsasd.png)
 
-One of the powerups gives the player the ability to transform into a zombie.
+One of the power ups gives the player the ability to transform into a zombie.
 
-![](https://github.com/Keral06/a/blob/f3c6d5a8a8d9d147c45adc63e2b31eb97e90bfc8/images/separadores/flecha.png)
+![](https://github.com/Keral06/a/blob/175f22ecbee522941b498ccb4471d3ace46e6659/images/separadores/aaaa%20copia.png)
 
 
 These are dropped by the bosses and make the player advance to the next stage.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
 
-When the player beats a level they are guided to the next one with this arrow.
+When the player beats a level, they are guided to the next one with this arrow.
 
 ![](https://github.com/Keral06/a/blob/f3c6d5a8a8d9d147c45adc63e2b31eb97e90bfc8/images/separadores/flecha.png)
 
@@ -66,6 +66,6 @@ Lastly, we have these. The house only shows up at the end alongside the image of
 
 ## Level art
 
-In this game there are three distinctive levels. Those levels have sublevels in them, but they all use the same art. These are the tile sets used throughout the whole game.
+In this game, there are three distinctive levels. Those levels have sublevels in them, but they all use the same art. These are the tile sets used throughout the whole game.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/1%20(1).png)
