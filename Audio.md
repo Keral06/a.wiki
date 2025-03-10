@@ -12,6 +12,7 @@ Stardew Valley OST - Journey Of The Prairie King - Final Boss & Ending
 Track that sounds when you fight the final boss.
 
 ***
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
 
 ##  FX
 
