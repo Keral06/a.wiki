@@ -106,7 +106,7 @@ After the player wins the game, they have the option to play in hard mode.
 
 ***
 
-## Gameplay
+#Gameplay
 
 RULES:
 * If the enemies touch the player, he loses one life
@@ -117,7 +117,7 @@ RULES:
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
-OBJECTS:
+## OBJECTS:
 
 Enemies:
 
@@ -162,7 +162,7 @@ Upgrades:
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
-CHARACTERS:
+## CHARACTERS:
 
 Player character:
 
@@ -173,7 +173,7 @@ Non-player characters:
 * Gopher
 * Wife 
 
-EVENTS:
+## EVENTS:
 
 * Shop
 * Upgrade of a stat
