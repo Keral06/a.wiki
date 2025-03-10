@@ -14,6 +14,10 @@ During the game the player encounters various enemies. These are their sprites.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/Enemigos.png)
 
+The enemies become shadowy when they die, before they turn into a green substance.
+
+![](https://github.com/Keral06/a/blob/8fd418669ea4e0e2d099ee16a38e9f6be628dca8/images/separadores/sombras.png)
+
 Those are not the only enemies, though, as the player must fight three boss fights. These are the bosses, a cowboy and Fector, the final boss.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/boss.png)
