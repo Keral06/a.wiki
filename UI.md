@@ -22,6 +22,8 @@ Here you can see the instructions the player is given when they start the game. 
 
 
 This is what appears at the beginning of the game and at the end.
+
+
 ![](https://github.com/Keral06/a/blob/9a7bca75ea305377982bf029cd5133b7e9fa02f9/images/separadores/x.png)
 ***
 
