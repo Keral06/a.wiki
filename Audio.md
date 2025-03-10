@@ -20,15 +20,15 @@ Track that sounds when you fight the final boss.
 
 This is the sound that plays as the player collides against a coin.
 
-[Enemy Death](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/dead.wav)
+[Death](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/dead.wav)
 
-This is the sound that plays when an enemy dies as a bullet impacts against it.
+This is the sound that plays when an enemy dies as a bullet impacts against it, and also when the player dies.
 
 [Walk Sound](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_Footstep.wav)
 
 This is what plays as any character (human) walks.
 
-[Deathç](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_dead.wav)
+[Death](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_dead.wav)
 
 This is the sound that plays when the player dies.
 
