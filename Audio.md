@@ -90,4 +90,6 @@ This plays when the player picks up the tombstone and turns into a zombie.
 [Journey of the prairie king overworld](https://github.com/Keral06/a/blob/d40e22cf6350abd1a263d94afca48e82deca3822/audio/74.-Journey-Of-The-Prairie-King-_Overworld__1.wav)
 
 [Journey of the prairie king outlaw](https://github.com/Keral06/a/blob/d40e22cf6350abd1a263d94afca48e82deca3822/audio/75.-Journey-Of-The-Prairie-King-_The-Outlaw_.wav)
+
+
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/qqq/qqq_page-0001.jpg)
