@@ -22,6 +22,8 @@ The sheriff badge, which increases fire rate and movement speed, and causes thre
 The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
 The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
 
+The player can keep a power up in their inventory at all times while still being able to use the ones they pick up instantaneously.
+
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
 ### The store
@@ -29,7 +31,7 @@ There are also updates. These can be purchased at the vendor, who appears at end
 
 Vendor Slot 1:
 Boots that upgrade movement speed. The first two visits will grant these, the first one costing 8 coins and the second 20.
-1-Up that grant one more life to the player. It costs 10 coins
+1-Up that grant one more life to the player. It costs 10 coins.
 
 Vendor slot 2:
 The first three visits will give the player guns that increase shooting speed.In order, they cost 10,20 and 30 coins respectively.
@@ -64,7 +66,7 @@ There are also two bosses the player will encounter:
 The cowboy. It appears in the first two fights, having 50 HP in the first and 100 HP in the second. Both fights with the cowboy take place in open fields with little cover. The player and cowboy are separated by a ravine/river, which can only be crossed with a lucky smoke bomb. The cowboy will run out of cover and shoot a volley of bullets upwards, sometimes matching the player's movements, before retreating back to cover. He often pauses behind cover, and sometimes outside of cover. Upon dying, the boss drops an extra life, a bridge appears crossing the river, and a raft pickup appears which sends the player to the next stage.
 Fector. It’s the final boss and has 350 HP. It is significantly more difficult than the Cowboy. Movement is not restricted on this stage, for the player or for Fector. Fector can fire directly at the player, or in eight directions, as with the Wheel power-up. As his health decreases, he starts summoning enemies. The player is victorious after defeating Fector.
 
-After the enemies are killed they also drop items and then the player is carried away by the golphers.
+After the enemies are killed they also drop items and then the player is carried away by the golfers.
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/qqq/qqq_page-0001.jpg)
 
@@ -93,7 +95,7 @@ OBJECTS:
 Enemies:
 
 * Orc
-* Spikeball
+* Spike ball
 * Ogre
 * Mushroom
 * Evil butterfly
@@ -154,7 +156,7 @@ EVENTS:
 
 KEYBOARD:
 With WASD the character moves in all directions (if two keys are pressed the character can move diagonally)
-With ↑←↓→ the character shoots in the selected direction (if two keys are pressed, the character can shoot diagonally)
+With ↑←↓→, the character shoots in the selected direction (if two keys are pressed, the character can shoot diagonally)
 Power-ups are activated by pressing SPACE
 
 GAMEPAD:
