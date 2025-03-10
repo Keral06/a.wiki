@@ -1,6 +1,6 @@
 # Narrative structure
 Since this is a minigame, it doesn’t have a background at all, unlike the original game.
-Stardew Valley is an open-ended country-life RPG where you inherit your grandfather’s farm and start a new life with almost no recourses at all. In the journey of the prairie king, it can be assumed that the player has to beat the enemies to reunite with his lover!
+Stardew Valley is an open-ended country-life RPG where you inherit your grandfather’s farm and start a new life with almost no recourses at all. In this minigame the player has to beat a number of enemies to be able to reunite with his partner.
 
 ![](https://github.com/Keral06/a/blob/aa25d7f9bba29ffed831d37633bfdd3943f12009/images/unnamed.png)
 ***
@@ -47,9 +47,9 @@ Boots that upgrade movement speed. The first two visits will grant these, the fi
 
 ### Vendor slot 2:
 
-The first three visits will give the player guns that increase shooting speed.In order, they cost 10,20 and 30 coins respectively.
-The super-gun, that applies the effect of the shotgun powerup permanently without the fire-rate debuff. Will also be shown as a 4th icon on the left, on top of the other 3. Picking up the shotgun power-up will not increase the bullet spread, but will still decrease fire-rate. This upgrade is only available in hard mode. It costs 99 coins.
-The sheriff badge, does the same as the power up one. Costs 10 coins
+The first three visits will give the player guns that increase shooting speed. In order, they cost 10,20 and 30 coins respectively.
+The super-gun, that applies the effect of the shotgun power up permanently without the fire-rate debuff. Will also be shown as a 4th icon on the left, on top of the other 3. Picking up the shotgun power-up will not increase the bullet spread, but will still decrease fire-rate. This upgrade is only available in hard mode. It costs 99 coins.
+The sheriff badge, does the same as the power up one. Costs 10 coins.
 
 ### Vendor slot 3:
 
@@ -63,19 +63,19 @@ A sheriff badge, that does the same as the power up one. Costs 10 coins.
 
 In the game, there are enemies that the player fights during the different areas. These are:
 
-The Orc, with 1HP. Walks slowly towards the player, often spawning in large numbers. First appears in stage 1.
+The Orc, with 1HP. Walks slowly towards the player, often spawning in large numbers. Appears in stage 1.
 
-The spike ball, with 2 HP while moving and 7HP when deployed. Inters the area, walks to a random location, and deploys into an armored spike ball. Kills the player on contact, whether deployed or undeployed. If time has run out and the only remaining enemies are spike balls, their HP is reduced to 1. Damage done to the spike ball while it is moving is still effective after it deploys. First appears in stage one.
+The spike ball, with 2 HP while moving and 7HP when deployed. Inters the area, walks to a random location, and deploys into an armored spike ball. Kills the player on contact, whether deployed or not. If time has run out and the only remaining enemies are spike balls, their HP is reduced to 1. Damage done to the spike ball while it is moving is still effective after it deploys. Appears in stage one.
 
-The ogre, with 3HP. It moves slowly and destroys spike balls on contact. First appears in stage 1 and stage 2.
+The ogre, with 3HP. It moves slowly and destroys spike balls on contact. Appears in stage 1 and stage 2.
 
-The mushroom, with 2 HP. It moves quickly, running as fast as a player without speed upgrades. First appears in stage 2.
+The mushroom, with 2 HP. It moves quickly, running as fast as a player without speed upgrades. Appears in stage 2.
 
-Evil butterfly, with 1 HP. This is the first flying enemy. It can spawn anywhere on the perimeter and fly towards the player, and can also fly over obstacles. First appears in stage 2.
+Evil butterfly, with 1 HP. This is the first flying enemy. It can spawn anywhere on the perimeter and fly towards the player, and can also fly over obstacles. Appears in stage 2.
 
-The mummy, with 6 HP. It moves slowly, but spawns in large hordes. First appears in stage 3.
+The mummy, with 6 HP. It moves slowly, but spawns in large hordes. Appears in stage 3.
 
-The Imp, with 3HP. It’s a flying enemy that can spawn anywhere on the perimeter, seeking the player. Can fly over obstacles and is not distracted by the Gopher or deterred by the Tombstone power-up. First appears in stage 3.
+The Imp, with 3HP. It’s a flying enemy that can spawn anywhere on the perimeter, seeking the player. Can fly over obstacles and is not distracted by the Gopher or deterred by the Tombstone power-up. Appears in stage 3.
 
 In the game there is also a friendly, Gopher, with infinite HP. It distracts enemies and draws them towards itself, killing them on impact. Does not harm the player and cannot be killed by them either. It disappears after fully crossing the screen. It may carry the player on a parade float after defeating a boss. It appears at random.
 
@@ -84,8 +84,14 @@ In the game there is also a friendly, Gopher, with infinite HP. It distracts ene
 ### Bosses
 
 There are also two bosses the player will encounter:
-The cowboy. It appears in the first two fights, having 50 HP in the first and 100 HP in the second. Both fights with the cowboy take place in open fields with little cover. The player and cowboy are separated by a ravine/river, which can only be crossed with a lucky smoke bomb. The cowboy will run out of cover and shoot a volley of bullets upwards, sometimes matching the player's movements, before retreating back to cover. He often pauses behind cover, and sometimes outside of cover. Upon dying, the boss drops an extra life, a bridge appears crossing the river, and a raft pickup appears which sends the player to the next stage.
-Fector. It’s the final boss and has 350 HP. It is significantly more difficult than the Cowboy. Movement is not restricted on this stage, for the player or for Fector. Fector can fire directly at the player, or in eight directions, as with the Wheel power-up. As his health decreases, he starts summoning enemies. The player is victorious after defeating Fector.
+
+### The cowboy.
+
+It appears in the first two fights, having 50 HP in the first and 100 HP in the second. Both fights with the cowboy take place in open fields with little cover. The player and cowboy are separated by a ravine/river, which can only be crossed with a lucky smoke bomb. The cowboy will run out of cover and shoot a volley of bullets upwards, sometimes matching the player's movements, before retreating back to cover. He often pauses behind cover, and sometimes outside of cover. Upon dying, the boss drops an extra life, a bridge appears crossing the river, and a raft pickup appears which sends the player to the next stage. He also drops some sort of wood and a skull that the player has to collect to go to the next stage.
+
+### Fector
+
+It’s the final boss and has 350 HP. It is significantly more difficult than the Cowboy. Movement is not restricted on this stage, for the player or for Fector. Fector can fire directly at the player, or in eight directions, as with the Wheel power-up. As his health decreases, he starts summoning enemies. After the player wins, he drops a heart that prompts the ending sequence. The player wins the game after defeating him.
 
 After the enemies are killed they also drop items and then the player is carried away by the golfers.
 
