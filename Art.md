@@ -26,6 +26,10 @@ Luckily, the player does not only encounter characters that want to harm him, an
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/friendly.png)
 
+This is what they use to carry the player,
+
+![](https://github.com/Keral06/a/blob/dc8c5650e3d6896207acbfa281ca606eef99efc8/images/separadores/112.png)
+
 Character wise the only ones left are the player and the store owner who is also his wife.
 
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/otros%20personajes%20copia.png)
