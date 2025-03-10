@@ -30,4 +30,4 @@ Character wise the only ones left are the player and the store owner.
 
 In this game there are three distinctive levels. Those levels have sublevels in them, but they all use the same art. These are the tile sets used throughout the whole game.
 
-![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/ampliado(2816x968).png)
+![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/1%20(1).png)
