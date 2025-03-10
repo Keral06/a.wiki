@@ -13,7 +13,7 @@ Journey of the prairie king is a shooter minigame that can be found inside the b
 
 ## Members
 
-* Irene Calatrava
+* [Irene Calatrava](https://github.com/irentren)
 * Queralt Escutia
 * Jiayi Wang
 
