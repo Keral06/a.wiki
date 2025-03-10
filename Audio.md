@@ -64,6 +64,8 @@ This plays as the cowboy reunites with his wife.
 
 This plays when the player picks up the tombstone and turns into a zombie.
 
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
+
 ***
 
 ## Individual links to all the files
