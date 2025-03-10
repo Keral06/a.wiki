@@ -11,29 +11,29 @@ There are 3 stages in game: prairie, which has 4 areas and a Boss fight and fore
 ## Power ups
 In game there are power ups dropped by enemies, those are:
 
-The 1 coin, that adds one coin to the player’s in game in game money.
+* The 1 coin, that adds one coin to the player’s in game in game money.
 
-The 5 coin, adds 5 coins to the player’s in game in game money. Appears less often.
+* The 5 coin, adds 5 coins to the player’s in game in game money. Appears less often.
 
-The 1-Up, which increases life by one.
+* The 1-Up, which increases life by one.
 
-Coffee, which increases movement speed for approximately 16 seconds.
+* Coffee, which increases movement speed for approximately 16 seconds.
 
-The heavy machine gun, which significantly increases fire rate and lasts about 12 seconds.
+* The heavy machine gun, which significantly increases fire rate and lasts about 12 seconds.
 
-The screen nuke, which instantly destroys all enemies on-screen, but they do not drop any items.
+* The screen nuke, which instantly destroys all enemies on-screen, but they do not drop any items.
 
-The shotgun, which causes three bullets to be fired at once in a cone at a slower rate for about 12 seconds.
+* The shotgun, which causes three bullets to be fired at once in a cone at a slower rate for about 12 seconds.
 
-The smoke bomb, which teleports the player to a random spot on-screen, causing the enemies to stand still confused with question marks in their head.  Enemies will continue to spawn, building up inside the spawn zones. Lasts about 4 seconds.
+* The smoke bomb, which teleports the player to a random spot on-screen, causing the enemies to stand still confused with question marks in their head.  Enemies will continue to spawn, building up inside the spawn zones. Lasts about 4 seconds.
 
-The sheriff badge, which increases fire rate and movement speed, and causes three bullets to be fired at once in a cone. With max boots/gun upgrades, this item is only a minor buff. Lasts about 24 seconds.
+* The sheriff badge, which increases fire rate and movement speed, and causes three bullets to be fired at once in a cone. With max boots/gun upgrades, this item is only a minor buff. Lasts about 24 seconds.
 
-The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
+* The tombstone, which transforms the player into a zombie for a brief amount of time, and it also grants increased movement speed and being able to kill the enemies on touch. Enemies flee from the player, and it lasts about 8 second. This power up does not work on bosses.
 
-The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
+* The wagon wheel, which gives the player the ability to shoot in 8 directions at once for 12 seconds.
 
-The player can keep a power up in their inventory at all times while still being able to use the ones they pick up instantaneously.
+* The player can keep a power up in their inventory at all times while still being able to use the ones they pick up instantaneously.
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/www/www_page-0001.jpg)
 
