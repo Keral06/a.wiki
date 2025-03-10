@@ -30,7 +30,7 @@ This is what plays as any character (human) walks.
 
 [Death](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_dead.wav)
 
-This is the sound that plays when the player dies.
+This is the sound that plays when the player dies definitively.
 
 [Explosion](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_explosion.wav)
 
@@ -49,9 +49,9 @@ These are the sounds the gun makes.
 
 The sound that plays when a monster is hit, but not killed.
 
-[Powerup](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_powerup.wav)
+[Power up](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/cowboy_powerup.wav)
 
-Sound that plays when the player picks up a powerup.
+Sound that plays when the player picks up a power up.
 
 [Store](https://github.com/Keral06/a/blob/40a320ec75151fcfcf490be916d064996284450c/images/JotPK%20(Audio%20%26%20FX)/Cowboy_Secret.wav)
 
