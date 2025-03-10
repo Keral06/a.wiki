@@ -49,7 +49,7 @@ These are all the powerups the player can get. They could also count as UI as th
 
 One of the powerups gives the player the ability to transform into a zombie.
 
-![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/aaaa.png)
+![](https://github.com/Keral06/a/blob/f3c6d5a8a8d9d147c45adc63e2b31eb97e90bfc8/images/separadores/flecha.png)
 
 
 These are dropped by the bosses and make the player advance to the next stage.
