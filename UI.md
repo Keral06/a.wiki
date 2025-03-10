@@ -13,12 +13,21 @@
 
 ![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
 
+## HUD analysis 
+
+On the top, we find a time bar that is the time you have to survive in order to advance.
+
+In the top left corner we find the lives, the coins and the place where the power up is stored.
+
+In the bottom left, we find the upgrades bought at the store.
+
+![](https://github.com/Keral06/a/blob/5a19e89232c88ef480ae89cdb1f8e2e51d6e36d2/images/separadores/Journey-Of-The-Prairie-King-gameplay.png)
+
 ***
 
 ## Sprite sheet of all the UI elements
 
 Here you can see the instructions the player is given when they start the game. The clock that shows next to the time/bar, and the coin and head that appear next to the money and the lives that the player has, respectively. There's also the pocket where the player keeps the power ups stored. The images in the art cathegory that show power ups and upgrades can also be thought as UI, since they appear in it when they are bught or in use.
-
 
 ![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/ui.png)
 
