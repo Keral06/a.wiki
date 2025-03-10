@@ -30,3 +30,6 @@ Journey of the prairie king is a shooter minigame that can be found inside the b
 [Audio](https://github.com/Keral06/a/wiki/Audio)
 
 [Art](https://github.com/Keral06/a/wiki/Audio)
+
+
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/dfgh/dfgh_page-0001.jpg)
