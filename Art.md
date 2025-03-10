@@ -24,7 +24,7 @@ Luckily, the player does not only encounter characters that want to harm him, an
 
 Character wise the only ones left are the player and the store owner who is also his wife.
 
-![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/otros%20personajes.png)
+![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/otros%20personajes%20copia.png)
 
 
 These are all the things that can be boight at the store. They turn into UI elements when bought. 
@@ -39,6 +39,10 @@ These are all the powerups the player can get. They could also count as UI as th
 These are dropped by the bosses and make the player advance to the next stage.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/aaassss.png)
+
+Lastly, we have these. The house only shows up at the end. In this image, you can also see the animations for different things in the game, like the smoke bomb or the substance the monsters leave behind when they die.
+
+![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/separadores/otros.png)
 
 ## Level art
 
