@@ -1,5 +1,16 @@
 ## Workflow of menus
 
+At the beginning of the game we are shown the logo of the game, and it jumps right into the game.
+
+The game over shows two buttons, to either quit the game or try again.
+
+When finished (and if the player has won), they are shown an image that says End.
+
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
+
+## HUD analysis 
+
 * LIVES: in the top left corner of the screen, it shows the number of lives left.
 
 * COINS: in the top left corner of the screen, it shows the number of coins available to use at the shop after completing a level.
@@ -9,17 +20,6 @@
 * UPGRADES: in the bottom left corner of the screen, it shows your current upgrades.
 
 * TIMER: at the top of the screen, it shows the time left to beat the level.
-
-
-![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
-
-## HUD analysis 
-
-On the top, we find a time bar that is the time you have to survive in order to advance.
-
-In the top left corner we find the lives, the coins and the place where the power up is stored.
-
-In the bottom left, we find the upgrades bought at the store.
 
 ![](https://github.com/Keral06/a/blob/5a19e89232c88ef480ae89cdb1f8e2e51d6e36d2/images/separadores/Journey-Of-The-Prairie-King-gameplay.png)
 
