@@ -58,7 +58,7 @@ These are dropped by the bosses and make the player advance to the next stage.
 
 Lastly, we have these. The house only shows up at the end alongside the image of the player and their wife kissing. In this image, you can also see the animations for different things in the game, like the smoke bomb or the different substances the monsters leave behind when they die. The dialogues said by the bosses are also here, alongside the different bullets that can be used through the game.
 
-![](https://github.com/Keral06/a/blob/0f3c7c6ffb1106907a3a8e27675e7ab3ab4a41f3/images/separadores/ssss.png)
+![](https://github.com/Keral06/a/blob/40f607e68234a8f1c0d4bc7107d0cc19aafdb049/images/separadores/otros%20copia.png)
 
 ## Level art
 
