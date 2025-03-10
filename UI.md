@@ -1,15 +1,17 @@
 ## Workflow of menus
 
-*LIVES: in the top left corner of the screen, it shows the number of lives left.
+* LIVES: in the top left corner of the screen, it shows the number of lives left.
 
-*COINS: in the top left corner of the screen, it shows the number of coins available to use at the shop after completing a level.
+* COINS: in the top left corner of the screen, it shows the number of coins available to use at the shop after completing a level.
 
-*POWER-UP: in the top left corner of the screen inside a square, it shows the item you have saved.
+* POWER-UP: in the top left corner of the screen inside a square, it shows the item you have saved.
 
-*UPGRADES: in the bottom left corner of the screen, it shows your current upgrades.
+* UPGRADES: in the bottom left corner of the screen, it shows your current upgrades.
 
-*TIMER: at the top of the screen, it shows the time left to beat the level.
+* TIMER: at the top of the screen, it shows the time left to beat the level.
 
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/dfgh/dfgh_page-0001.jpg)
 
 ***
 
