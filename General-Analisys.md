@@ -1,7 +1,7 @@
 ## Genre
 It’s a twin stick shooter, a classic one being SmashTV, Robotron 2048... In these games, enemies spawn and the player has to shoot them while collecting power ups and getting improvements for their abilities. 
 
-![](https://github.com/Keral06/a/blob/f1fc81079a3a9e2f6b926f3ab6e6039aaf5a0716/images/smash-tv-screenshot-1.png)
+![Smash TV screenshot](https://github.com/Keral06/a/blob/f1fc81079a3a9e2f6b926f3ab6e6039aaf5a0716/images/smash-tv-screenshot-1.png)
 
 ***
 
