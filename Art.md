@@ -77,8 +77,17 @@ In this game, there are three distinctive levels. Those levels have sublevels in
 ![](https://github.com/Keral06/a/blob/2f1fe39f48a922bc38dcb3c1d569cfb79060f3b9/images/separadores/level%20art/Area%201%20IRENE.gif)
 
 ### Area 2
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/separadores/level%20art/Area%201_2.gif)
+
 ### Area 3
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/separadores/level%20art/Area%201_3.gif)
+
 ### Area 4
+
+![](https://github.com/Keral06/a/blob/00b65c8b4115e3e8611424b0c3804d8f9a0e9af2/images/separadores/level%20art/Area%201_4.gif)
+
 ### Boss
 
 ![](https://github.com/Keral06/a/blob/f754c7f3c07bc16770e582ccd394c36357b87c55/images/separadores/level%20art/Area%201_Boss.gif)
