@@ -22,7 +22,7 @@ Luckily, the player does not only encounter characters that want to harm him, an
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/friendly.png)
 
-Character wise the only ones left are the player and the store owner.
+Character wise the only ones left are the player and the store owner who is also his wife.
 
 ![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/otros%20personajes.png)
 
