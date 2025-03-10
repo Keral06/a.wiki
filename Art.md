@@ -73,6 +73,9 @@ In this game, there are three distinctive levels. Those levels have sublevels in
 ## Stage 1
 
 ### Area 1
+
+![](https://github.com/Keral06/a/blob/2f1fe39f48a922bc38dcb3c1d569cfb79060f3b9/images/separadores/level%20art/Area%201%20IRENE.gif)
+
 ### Area 2
 ### Area 3
 ### Area 4
