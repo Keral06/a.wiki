@@ -1,7 +1,7 @@
 ## Mood analysis
-Journey of the praire king is a pixel art game. The art reproduces a south west style, with guns and cowboy style art. It's inspired by old arcades, as it is one itself, although it's one found inside another game.
+Journey of the prairie king is a pixel art game. The art reproduces a south-west style, with guns and cowboy style art. It's inspired by old arcades, as it is one itself, although it's one found inside another game.
 
-The sound also reflects the retro style, avoiding the use of more modern sounds and using those that can bring some sort of level of nostalgia. The colors are bright in the beginning but end in a less saturated one in the last levels, showing the progression of difficulty through the color pallette.
+The sound also reflects the retro style, avoiding the use of more modern sounds and using those that can bring some sort of level of nostalgia. The colors are bright in the beginning but end in a less saturated one in the last levels, showing the progression of difficulty through the color palette.
 
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/separadores/qqq/qqq_page-0001.jpg)
 
@@ -10,5 +10,24 @@ The sound also reflects the retro style, avoiding the use of more modern sounds 
 This image is all the sprites used in game, not separating the characters from the UI elements.
 ![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/ampliado(2816x968).png)
 
+During the game the player encounters various enemies. These are their sprites.
+
+![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/Enemigos.png)
+
+Those are not the only enemies, though, as the player must fight three boss fights. These are the bosses, a cowboy and Fector, the final boss.
+
+![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/boss.png)
+
+Luckily, the player does not only encounter characters that want to harm him, and this one is that:  a friendly that helps the player.
+
+![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/friendly.png)
+
+Character wise the only ones left are the player and the store owner.
+
+![](https://github.com/Keral06/a/blob/eda1c3a0149d9c86865ea7b2db25d7ab6ed8ab7f/images/separadores/otros%20personajes.png)
+
 ## Level art
 
+In this game there are three distinctive levels. Those levels have sublevels in them, but they all use the same art. These are the tile sets used throughout the whole game.
+
+![](https://github.com/Keral06/a/blob/668b53d0e2a6e737d9a3f97bd7c7688b34f1f629/images/ampliado(2816x968).png)
