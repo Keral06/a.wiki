@@ -31,9 +31,17 @@ These are all the things that can be bought at the store. They turn into UI elem
 
 ![](https://github.com/Keral06/a/blob/2fb842a3c185ed1afff2b2a3d96a8f1fde2bd699/images/separadores/eeeee.png)
 
+The store looks like this.
+
+![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/tienda.png)
+
 These are all the powerups the player can get. They could also count as UI as they are put in a box when the player puts them on hold.
 
 ![](https://github.com/Keral06/a/blob/7f28d289cc37f09ecaf58ddb700b1753377e7785/images/separadores/sdaasdasdasdasdasdadsasd.png)
+
+One of the powerups gives the player the ability to transform into a zombie.
+
+![](https://github.com/Keral06/a/blob/279356a545cd8674e1cd814bf2b94f6a3be7ae7d/images/separadores/aaaa.png)
 
 
 These are dropped by the bosses and make the player advance to the next stage.
